@@ -75,7 +75,7 @@
         "@babel/parser": "^7.26.9",
         "@types/estree": "^1.0.8",
         "@types/estree-jsx": "^1.0.5",
-        "flow-parser": "^0.126.1",
+        "flow-parser": "^0.346.0",
         "tsdown": "0.23.4",
       },
       "peerDependencies": {
@@ -497,7 +497,9 @@
 
     "flatted": ["flatted@3.4.2", "", {}, "sha512-PjDse7RzhcPkIJwy5t7KPWQSZ9cAbzQXcafsetQoD7sOJRQlGikNbx7yZp2OotDnJyrDcbyRq3Ttb18iYOqkxA=="],
 
-    "flow-parser": ["flow-parser@0.126.1", "", {}, "sha512-HDQAPl2F8vuGgyVm/Zx4vmT9Ja/ACAVIWVA3FRIcNoklkWsWDv+2vv2oVLk/2n+jAzESmvA5nFc2ElayVFZN1A=="],
+    "flow-estree": ["flow-estree@0.346.0", "", {}, "sha512-N8JA91oKiEYz73t+kHtDHMYvHjHJXQDrl6PEItAmc1ejujzEGiWSV8KE4QDFt/HVp6aehCdngR7Ctmx5OhKp6g=="],
+
+    "flow-parser": ["flow-parser@0.346.0", "", { "dependencies": { "flow-estree": "0.346.0" } }, "sha512-rKC1hda4ovqMg0Fcw8eEd3W69eZVnZdOMeJooJekxgiC8Bf7S99nkESzaLXjLk8sjDnIRWTdVqZ0dGVnlC9+UA=="],
 
     "function-bind": ["function-bind@1.1.2", "", {}, "sha512-7XHNxH7qX9xG5mIwxkhumTox/MIRNcOgDrxWsMt2pAr23WHp6MrRlN7FBSFpCpr+oVO0F744iUgR82nJMfG2SA=="],
 
